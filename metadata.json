@@ -1,0 +1,6 @@
+{
+  "name": "Local Artisan Marketplace",
+  "description": "An interactive direct-service marketplace linking local artisans—such as electricians, carpenters, tailors, designers, and mechanics—with community clients seeking quotes and custom services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
